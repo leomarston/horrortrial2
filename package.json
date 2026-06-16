@@ -4,9 +4,11 @@
   "private": true,
   "description": "A minimal first-person horror chase built with Three.js.",
   "type": "module",
+  "engines": {
+    "node": ">=18"
+  },
   "scripts": {
-    "start": "python3 -m http.server 8000",
-    "serve": "npx --yes http-server -p 8000 -c-1 ."
+    "start": "node server.js"
   },
   "license": "CC-BY-4.0"
 }

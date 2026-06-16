@@ -28,14 +28,20 @@ GLB models are fetched over HTTP, so you must serve the folder (opening
 in the models, and **no internet connection is required**.
 
 ```bash
-# Python (any version 3.x)
+npm start                  # runs server.js (zero dependencies), then open http://localhost:8000/
+# …or, without Node:
 python3 -m http.server 8000
-
-# …or Node
-npx http-server -p 8000
 ```
 
-Then open <http://localhost:8000/>.
+## Deploy on Railway
+
+The included `server.js` is a tiny zero-dependency static server that listens on
+`process.env.PORT`, so it works on Railway out of the box:
+
+1. Create a new Railway service from this GitHub repo.
+2. Railway auto-detects Node and runs `npm start` — no build step, no env vars needed.
+
+The server binds to `0.0.0.0:$PORT` and serves `index.html` at `/`.
 
 ## How it works
 
