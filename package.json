@@ -1,0 +1,12 @@
+{
+  "name": "the-forest",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A minimal first-person horror chase built with Three.js.",
+  "type": "module",
+  "scripts": {
+    "start": "python3 -m http.server 8000",
+    "serve": "npx --yes http-server -p 8000 -c-1 ."
+  },
+  "license": "CC-BY-4.0"
+}
